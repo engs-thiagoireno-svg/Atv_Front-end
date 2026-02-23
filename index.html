@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Festival Music Night</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎵 Festival Music Night 2026 🎵</h1>
+    <p>Garanta já o seu ingresso!</p>
+</header>
+
+<!-- IMAGEM -->
+<section>
+    <h2>Imagem do Evento</h2>
+    <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063" alt="Show musical">
+</section>
+
+<!-- VÍDEO (YouTube incorporado corretamente) -->
+<section>
+    <h2>Vídeo Promocional</h2>
+
+    <iframe 
+        width="100%" 
+        height="400"
+        src="https://www.youtube.com/embed/kjX5f7vLFwY"
+        title="Vídeo do evento"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+<!-- ÁUDIO -->
+<section>
+    <h2>Música do Evento</h2>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<!-- TABELA -->
+<section>
+    <h2>Horários dos Shows</h2>
+
+    <table>
+        <tr>
+            <th>Horário</th>
+            <th>Artista/Banda</th>
+            <th>Palco</th>
+        </tr>
+        <tr>
+            <td>18:00</td>
+            <td>Banda Solar</td>
+            <td>Principal</td>
+        </tr>
+        <tr>
+            <td>20:00</td>
+            <td>DJ Night</td>
+            <td>Eletrônico</td>
+        </tr>
+        <tr>
+            <td>22:00</td>
+            <td>Rock Masters</td>
+            <td>Principal</td>
+        </tr>
+    </table>
+</section>
+
+<!-- FORMULÁRIO -->
+<section>
+    <h2>Inscrição</h2>
+
+    <form id="formInscricao">
+
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="email" id="email" placeholder="E-mail" required>
+        <input type="tel" id="telefone" placeholder="Telefone" required>
+
+        <p>Tipo de ingresso:</p>
+
+        <label><input type="radio" name="ingresso" value="Pista" required> Pista</label>
+        <label><input type="radio" name="ingresso" value="VIP"> VIP</label>
+        <label><input type="radio" name="ingresso" value="Camarote"> Camarote</label>
+
+        <label>
+            <input type="checkbox" id="updates">
+            Receber atualizações por e-mail
+        </label>
+
+        <button type="submit">Enviar Inscrição</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
